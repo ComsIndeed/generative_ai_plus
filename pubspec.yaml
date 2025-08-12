@@ -1,0 +1,21 @@
+name: generative_ai_plus
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+publish_to: none
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.8.1
+
+# Add regular dependencies here.
+dependencies:
+  # path: ^1.8.0
+  google_generative_ai:
+    git:
+      url: https://github.com/ComsIndeed/generative-ai-dart.git
+      path: pkgs/google_generative_ai
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.24.0
